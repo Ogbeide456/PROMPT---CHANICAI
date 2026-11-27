@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="AI Tool Shortcuts Hub preview mockup using placeholder sample cards">
+  <defs>
+    <linearGradient id="hubBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="55%" stop-color="#030714" />
+      <stop offset="100%" stop-color="#0B2559" />
+    </linearGradient>
+    <radialGradient id="hubGlow" cx="85%" cy="15%" r="50%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="480" rx="20" fill="url(#hubBg)" />
+  <rect width="800" height="480" rx="20" fill="url(#hubGlow)" />
+  <rect x="20" y="20" width="760" height="440" rx="14" fill="#03060E" fill-opacity="0.88" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1.5" />
+
+  <!-- Top Bar -->
+  <rect x="20" y="20" width="760" height="52" rx="14" fill="#0B2559" fill-opacity="0.55" />
+  <text x="44" y="51" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">AI Tool Shortcuts Hub — Verified Directory</text>
+  <rect x="644" y="33" width="116" height="26" rx="13" fill="#000000" stroke="#4DB8FF" stroke-opacity="0.7" stroke-width="1.2" />
+  <text x="702" y="50" text-anchor="middle" fill="#4DB8FF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">VERIFIED DOCS</text>
+
+  <!-- App Filter Tabs -->
+  <rect x="40" y="90" width="96" height="32" rx="8" fill="#2563EB" />
+  <text x="88" y="111" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700">All AI Apps</text>
+
+  <rect x="148" y="90" width="118" height="32" rx="8" fill="#000000" stroke="#94A3B8" stroke-opacity="0.3" />
+  <text x="207" y="111" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12">Text Assistants</text>
+
+  <rect x="278" y="90" width="118" height="32" rx="8" fill="#000000" stroke="#94A3B8" stroke-opacity="0.3" />
+  <text x="337" y="111" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12">Image Tools</text>
+
+  <rect x="408" y="90" width="128" height="32" rx="8" fill="#000000" stroke="#94A3B8" stroke-opacity="0.3" />
+  <text x="472" y="111" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12">Code Assistants</text>
+
+  <!-- Filter Row -->
+  <rect x="40" y="136" width="720" height="38" rx="8" fill="#0B2559" fill-opacity="0.28" stroke="#94A3B8" stroke-opacity="0.24" />
+  <text x="58" y="159" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Filters:  Type (Workflow / Mode / Syntax)   |   Goal   |   Platform (Web / Desktop / Mobile)   |   Plan (Free / Paid)</text>
+
+  <!-- Sample Shortcut Card 1 -->
+  <rect x="40" y="190" width="720" height="76" rx="12" fill="#0B2559" fill-opacity="0.35" stroke="#4DB8FF" stroke-opacity="0.45" />
+  <text x="60" y="218" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">Sample shortcut — Preview placeholder</text>
+  <rect x="338" y="202" width="110" height="22" rx="6" fill="#000000" stroke="#4DB8FF" stroke-opacity="0.6" />
+  <text x="393" y="217" text-anchor="middle" fill="#4DB8FF" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">Workflow Recipe</text>
+  <text x="60" y="244" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Original summary + step-by-step instructions • Source link • Verified date badge</text>
+  <rect x="650" y="210" width="90" height="34" rx="8" fill="#2563EB" />
+  <text x="695" y="231" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700">Copy</text>
+
+  <!-- Sample Shortcut Card 2 -->
+  <rect x="40" y="278" width="720" height="76" rx="12" fill="#0B2559" fill-opacity="0.25" stroke="#94A3B8" stroke-opacity="0.24" />
+  <text x="60" y="306" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">Sample shortcut — Built-in mode toggle</text>
+  <rect x="338" y="290" width="110" height="22" rx="6" fill="#000000" stroke="#94A3B8" stroke-opacity="0.35" />
+  <text x="393" y="305" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="10">Built-in Mode</text>
+  <text x="60" y="332" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Platforms: Web / Desktop • Plan: Free &amp; Paid • Official Docs Link</text>
+  <rect x="650" y="298" width="90" height="34" rx="8" fill="#000000" stroke="#4DB8FF" />
+  <text x="695" y="319" text-anchor="middle" fill="#4DB8FF" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600">Details</text>
+
+  <!-- Sample Shortcut Card 3 -->
+  <rect x="40" y="366" width="720" height="74" rx="12" fill="#0B2559" fill-opacity="0.25" stroke="#94A3B8" stroke-opacity="0.24" />
+  <text x="60" y="394" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">Sample shortcut — Reusable instruction snippet</text>
+  <rect x="366" y="378" width="114" height="22" rx="6" fill="#000000" stroke="#94A3B8" stroke-opacity="0.35" />
+  <text x="423" y="393" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="10">Snippet</text>
+  <text x="60" y="420" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="11">Zero AI cost to browse • Human-verified entries only • Report outdated anytime</text>
+  <rect x="650" y="386" width="90" height="34" rx="8" fill="#000000" stroke="#94A3B8" stroke-opacity="0.4" />
+  <text x="695" y="407" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="12">Save</text>
+</svg>

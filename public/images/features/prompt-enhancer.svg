@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Prompt Enhancer and Framework Mode preview mockup">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050B1D" />
+      <stop offset="55%" stop-color="#02040A" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+    <radialGradient id="topGlow" cx="85%" cy="10%" r="50%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="glowLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.08" />
+      <stop offset="50%" stop-color="#4DB8FF" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.08" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="480" rx="20" fill="url(#bgGrad)" />
+  <rect width="800" height="480" rx="20" fill="url(#topGlow)" />
+  <rect x="20" y="20" width="760" height="440" rx="14" fill="#03060E" fill-opacity="0.88" stroke="#94A3B8" stroke-opacity="0.24" stroke-width="1.5" />
+
+  <!-- Top Bar -->
+  <rect x="20" y="20" width="760" height="52" rx="14" fill="#0B2559" fill-opacity="0.55" />
+  <circle cx="48" cy="46" r="6" fill="#4DB8FF" />
+  <circle cx="68" cy="46" r="6" fill="#94A3B8" fill-opacity="0.45" />
+  <circle cx="88" cy="46" r="6" fill="#94A3B8" fill-opacity="0.25" />
+  <text x="114" y="51" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Prompt Enhancer &amp; Framework Mode</text>
+  <rect x="652" y="33" width="108" height="26" rx="13" fill="#000000" stroke="#4DB8FF" stroke-opacity="0.7" stroke-width="1.2" />
+  <text x="706" y="50" text-anchor="middle" fill="#4DB8FF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">ENHANCER</text>
+
+  <!-- Left Pane: Input & Framework Selector -->
+  <rect x="40" y="92" width="336" height="348" rx="12" fill="#0B2559" fill-opacity="0.28" stroke="#94A3B8" stroke-opacity="0.24" />
+  <text x="60" y="120" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">1. Plain Prompt Input</text>
+  <rect x="60" y="132" width="296" height="86" rx="8" fill="#000000" stroke="#94A3B8" stroke-opacity="0.35" />
+  <text x="76" y="158" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12">"Write a launch email for our AI app"</text>
+  <rect x="76" y="172" width="180" height="8" rx="4" fill="#94A3B8" fill-opacity="0.22" />
+  <rect x="76" y="188" width="128" height="8" rx="4" fill="#94A3B8" fill-opacity="0.16" />
+
+  <text x="60" y="246" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">2. Prompt Framework Mode</text>
+  <rect x="60" y="260" width="64" height="28" rx="6" fill="#2563EB" />
+  <text x="92" y="278" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700">Auto</text>
+
+  <rect x="132" y="260" width="68" height="28" rx="6" fill="#000000" stroke="#94A3B8" stroke-opacity="0.35" />
+  <text x="166" y="278" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="11">CRISP</text>
+
+  <rect x="208" y="260" width="70" height="28" rx="6" fill="#000000" stroke="#94A3B8" stroke-opacity="0.35" />
+  <text x="243" y="278" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="11">RTCFC</text>
+
+  <rect x="286" y="260" width="70" height="28" rx="6" fill="#000000" stroke="#4DB8FF" stroke-width="1.2" />
+  <text x="321" y="278" text-anchor="middle" fill="#4DB8FF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600">CO-STAR</text>
+
+  <rect x="60" y="298" width="74" height="28" rx="6" fill="#000000" stroke="#94A3B8" stroke-opacity="0.35" />
+  <text x="97" y="316" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="11">RISEN</text>
+
+  <rect x="142" y="298" width="64" height="28" rx="6" fill="#000000" stroke="#94A3B8" stroke-opacity="0.35" />
+  <text x="174" y="316" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="11">RTF</text>
+
+  <!-- Primary CTA -->
+  <rect x="60" y="370" width="296" height="44" rx="8" fill="#2563EB" />
+  <text x="208" y="397" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Generate Better Prompt</text>
+
+  <!-- Right Pane: Structured Output -->
+  <rect x="396" y="92" width="364" height="348" rx="12" fill="#0B2559" fill-opacity="0.34" stroke="#4DB8FF" stroke-opacity="0.45" />
+  <text x="416" y="120" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">Enhanced Output</text>
+  <rect x="640" y="103" width="100" height="24" rx="12" fill="#000000" stroke="#4DB8FF" stroke-opacity="0.7" />
+  <text x="690" y="119" text-anchor="middle" fill="#4DB8FF" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600">Picked: CO-STAR</text>
+
+  <rect x="416" y="136" width="324" height="190" rx="8" fill="#000000" stroke="#94A3B8" stroke-opacity="0.28" />
+  <text x="432" y="160" fill="#4DB8FF" font-family="monospace" font-size="11" font-weight="700">[CONTEXT]</text>
+  <rect x="514" y="152" width="204" height="8" rx="4" fill="#F8FAFC" fill-opacity="0.7" />
+  <text x="432" y="190" fill="#4DB8FF" font-family="monospace" font-size="11" font-weight="700">[OBJECTIVE]</text>
+  <rect x="514" y="182" width="186" height="8" rx="4" fill="#F8FAFC" fill-opacity="0.65" />
+  <text x="432" y="220" fill="#4DB8FF" font-family="monospace" font-size="11" font-weight="700">[STYLE/TONE]</text>
+  <rect x="526" y="212" width="174" height="8" rx="4" fill="#94A3B8" fill-opacity="0.65" />
+  <text x="432" y="250" fill="#4DB8FF" font-family="monospace" font-size="11" font-weight="700">[AUDIENCE]</text>
+  <rect x="514" y="242" width="194" height="8" rx="4" fill="#94A3B8" fill-opacity="0.55" />
+  <text x="432" y="280" fill="#4DB8FF" font-family="monospace" font-size="11" font-weight="700">[RESPONSE]</text>
+  <rect x="514" y="272" width="160" height="8" rx="4" fill="#F8FAFC" fill-opacity="0.6" />
+
+  <rect x="416" y="338" width="324" height="82" rx="8" fill="#000000" stroke="#4DB8FF" stroke-opacity="0.35" />
+  <text x="432" y="360" fill="#4DB8FF" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700">WHAT CHANGED &amp; WHY</text>
+  <rect x="432" y="372" width="286" height="8" rx="4" fill="#94A3B8" fill-opacity="0.5" />
+  <rect x="432" y="388" width="240" height="8" rx="4" fill="#94A3B8" fill-opacity="0.4" />
+  <rect x="432" y="404" width="190" height="8" rx="4" fill="#94A3B8" fill-opacity="0.3" />
+
+  <rect x="40" y="72" width="720" height="2" fill="url(#glowLine)" />
+</svg>
