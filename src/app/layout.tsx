@@ -5,7 +5,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { ThemeProvider } from "@/components/theme/ThemeProvider";
 import { getPublicEnv } from "@/lib/env";
-// @ts-expect-error -- Next.js handles global CSS imports without a TypeScript module declaration.
+
 import "./globals.css";
 
 const inter = Inter({
